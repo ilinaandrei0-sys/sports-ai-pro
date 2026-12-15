@@ -1,3 +1,4 @@
+// redeploy
 export default async (request) => {
   const key = Netlify.env.get("SPORTSTATS_KEY");
 
